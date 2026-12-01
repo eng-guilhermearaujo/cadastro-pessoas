@@ -1,0 +1,22 @@
+{
+  "pessoas": [
+    {
+      "id": 1,
+      "nome": "Ana Souza",
+      "idade": 28,
+      "cpf": "123.456.789-00"
+    },
+    {
+      "id": 3,
+      "nome": "Carla Mendes",
+      "idade": 22,
+      "cpf": "456.789.123-00"
+    },
+    {
+      "nome": "Diego Rocha ",
+      "idade": 41,
+      "cpf": "32165498700",
+      "id": 4
+    }
+  ]
+}
